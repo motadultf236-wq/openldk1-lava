@@ -1,0 +1,6 @@
+public class HelloLava {
+    public static void main(String[] args) {
+        System.out.println("Hello from LAVA!");
+        System.out.println("This .lav program is running on an OpenJDK runtime.");
+    }
+}

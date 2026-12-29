@@ -1,0 +1,9 @@
+LAVA Toolchain
+Copyright (c) 2026 El Motasim Billah Cherrati.
+
+AI Author/BEF (Backup Error Fixer): ChatGPT.
+
+The toolchain source files in this package are an initial project implementation.
+OpenJDK is a separate upstream project and is not included in this source package.
+Its own copyrights and license terms remain applicable to any OpenJDK binaries or
+source code used with LAVA.
